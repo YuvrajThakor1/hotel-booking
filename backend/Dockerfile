@@ -18,7 +18,7 @@ WORKDIR /var/www/html
 COPY . .
 
 # Laravel dependencies install karein
-RUN rm -f composer.lock && composer install --no-dev --optimize-autoloader --no-interaction --ignore-platform-reqs
+RUN composer install --no-dev --optimize-autoloader --no-interaction --prefer-dist --no-scripts
 
 # Permissions set karein
 RUN chown -R www-data:www-data storage bootstrap/cache \
