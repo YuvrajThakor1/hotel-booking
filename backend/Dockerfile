@@ -18,7 +18,7 @@ WORKDIR /var/www/html
 COPY . .
 
 # Laravel dependencies install karein
-RUN composer update -W --no-dev --optimize-autoloader --no-interaction
+RUN composer update -W -W -W --no-dev --optimize-autoloader --no-interaction
 
 # Permissions set karein
 RUN chown -R www-data:www-data storage bootstrap/cache \
