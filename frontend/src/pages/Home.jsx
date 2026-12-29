@@ -74,6 +74,7 @@ export default function Home() {
     <div>
       {/* Marriott Bonvoy Inspired Hero Section */}
       <section
+        className="home-hero"
         style={{
           position: "relative",
           minHeight: "560px",
@@ -91,6 +92,7 @@ export default function Home() {
         {/* Floating Search Capsule Bar (Marriott Style) */}
         <div style={{ maxWidth: "1080px", width: "100%", margin: "0 auto 30px" }}>
           <form
+            className="home-search-form"
             onSubmit={handleSearchSubmit}
             style={{
               backgroundColor: "#ffffff",
@@ -104,7 +106,7 @@ export default function Home() {
             }}
           >
             {/* Destination Input */}
-            <div style={{ flex: "1 1 280px", padding: "8px 16px", borderRight: "1px solid #e2e8f0" }}>
+            <div className="home-search-field" style={{ flex: "1 1 280px", padding: "8px 16px", borderRight: "1px solid #e2e8f0" }}>
               <label
                 style={{
                   display: "block",
@@ -137,7 +139,7 @@ export default function Home() {
             </div>
 
             {/* Dates Input */}
-            <div style={{ flex: "1 1 240px", padding: "8px 16px", borderRight: "1px solid #e2e8f0" }}>
+            <div className="home-search-field" style={{ flex: "1 1 240px", padding: "8px 16px", borderRight: "1px solid #e2e8f0" }}>
               <label
                 style={{
                   display: "block",
@@ -151,8 +153,9 @@ export default function Home() {
               >
                 📅 Dates (Check-In / Out)
               </label>
-              <div style={{ display: "flex", gap: "8px", alignItems: "center" }}>
+              <div className="home-date-range" style={{ display: "flex", gap: "8px", alignItems: "center" }}>
                 <input
+                  className="home-date-input"
                   type="date"
                   value={checkInDate}
                   onChange={(e) => setCheckInDate(e.target.value)}
@@ -168,6 +171,7 @@ export default function Home() {
                 />
                 <span style={{ color: "#94a3b8" }}>—</span>
                 <input
+                  className="home-date-input"
                   type="date"
                   value={checkOutDate}
                   onChange={(e) => setCheckOutDate(e.target.value)}
@@ -185,7 +189,7 @@ export default function Home() {
             </div>
 
             {/* Rooms & Guests */}
-            <div style={{ flex: "1 1 180px", padding: "8px 16px" }}>
+            <div className="home-search-field" style={{ flex: "1 1 180px", padding: "8px 16px" }}>
               <label
                 style={{
                   display: "block",
@@ -206,6 +210,7 @@ export default function Home() {
 
             {/* Find Hotels Black Pill Button */}
             <button
+              className="home-search-button"
               type="submit"
               style={{
                 backgroundColor: "#111827",
@@ -245,6 +250,7 @@ export default function Home() {
           </div>
 
           <h1
+            className="home-hero__title"
             style={{
               fontSize: "2.8rem",
               fontWeight: "900",
@@ -293,6 +299,7 @@ export default function Home() {
 
       {/* Special Offers Section */}
       <section
+        className="home-benefits-section"
         id="offers"
         style={{
           padding: "50px 48px",
@@ -372,7 +379,7 @@ export default function Home() {
       </section>
 
       {/* Hotel Catalog Section */}
-      <section id="hotel-catalog" style={{ padding: "50px 48px 80px" }}>
+      <section className="home-catalog-section" id="hotel-catalog" style={{ padding: "50px 48px 80px" }}>
         <div style={{ maxWidth: "1280px", margin: "0 auto 28px" }}>
           <span style={{ fontSize: "11px", fontWeight: "800", letterSpacing: "0.12em", color: "#f59e0b", textTransform: "uppercase" }}>
             Curated Portfolio

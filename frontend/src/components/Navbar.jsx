@@ -16,6 +16,7 @@ export default function Navbar() {
 
   return (
     <header
+      className="site-header"
       style={{
         position: "sticky",
         top: 0,
@@ -86,7 +87,7 @@ export default function Navbar() {
       </Link>
 
       {/* Center Nav Links - Clean & Uncluttered */}
-      <nav style={{ display: "flex", alignItems: "center", gap: "24px" }}>
+      <nav className="site-header__nav" style={{ display: "flex", alignItems: "center", gap: "24px" }}>
         <Link
           to="/"
           style={{
@@ -155,7 +156,7 @@ export default function Navbar() {
       </nav>
 
       {/* Right Side: Trips / Sign In */}
-      <div style={{ display: "flex", alignItems: "center", gap: "16px" }}>
+      <div className="site-header__actions" style={{ display: "flex", alignItems: "center", gap: "16px" }}>
         {isAuthenticated ? (
           <div style={{ display: "flex", alignItems: "center", gap: "14px" }}>
             <Link

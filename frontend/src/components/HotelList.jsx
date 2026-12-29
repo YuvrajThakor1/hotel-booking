@@ -101,6 +101,7 @@ export default function HotelList({ onBookNow, onViewDetails, searchTerm = "", s
     <div style={{ maxWidth: "1280px", margin: "0 auto" }}>
       {/* City Filter Pills */}
       <div
+        className="hotel-filters"
         id="destinations"
         style={{
           display: "flex",
@@ -111,7 +112,7 @@ export default function HotelList({ onBookNow, onViewDetails, searchTerm = "", s
           marginBottom: "28px",
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", gap: "8px", flexWrap: "wrap" }}>
+        <div className="hotel-destination-filters" style={{ display: "flex", alignItems: "center", gap: "8px", flexWrap: "wrap" }}>
           <span style={{ fontSize: "13px", fontWeight: "700", color: "var(--text-dim)", marginRight: "6px", textTransform: "uppercase" }}>
             Destinations:
           </span>
@@ -140,7 +141,7 @@ export default function HotelList({ onBookNow, onViewDetails, searchTerm = "", s
         </div>
 
         {/* Quick price filter */}
-        <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
+        <div className="hotel-price-filter" style={{ display: "flex", alignItems: "center", gap: "10px" }}>
           <span style={{ fontSize: "13px", color: "var(--text-muted)" }}>
             Max: <strong style={{ color: "#fff" }}>₹{maxPrice.toLocaleString("en-IN")}</strong>
           </span>
@@ -164,6 +165,7 @@ export default function HotelList({ onBookNow, onViewDetails, searchTerm = "", s
         </div>
       ) : filteredHotels.length === 0 ? (
         <div
+          className="hotel-card-grid"
           style={{
             textAlign: "center",
             padding: "60px 20px",

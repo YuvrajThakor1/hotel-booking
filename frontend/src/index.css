@@ -185,3 +185,156 @@ table {
     grid-template-columns: 1fr !important;
   }
 }
+
+.site-header {
+  gap: 20px;
+}
+
+.site-header__nav,
+.site-header__actions {
+  min-width: 0;
+}
+
+.home-search-field,
+.home-search-button {
+  min-width: 0;
+}
+
+.home-date-input {
+  min-width: 0;
+  width: 0;
+  flex: 1;
+}
+
+.hotel-card-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr)) !important;
+}
+
+@media (max-width: 768px) {
+  .site-header {
+    padding: 12px 16px !important;
+  }
+
+  .site-header__nav {
+    flex-wrap: nowrap;
+    justify-content: flex-start !important;
+    gap: clamp(14px, 4vw, 24px) !important;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .site-header__nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .site-header__nav a {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+
+  .site-header__actions {
+    margin-left: auto;
+  }
+
+  .home-hero {
+    min-height: 0 !important;
+    padding: 24px 16px 36px !important;
+    gap: 32px;
+  }
+
+  .home-search-form {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px !important;
+    padding: 10px !important;
+  }
+
+  .home-search-field {
+    flex: initial !important;
+    padding: 10px !important;
+    border-right: 0 !important;
+  }
+
+  .home-search-field:first-child,
+  .home-search-field:nth-child(2) {
+    grid-column: 1 / -1;
+    border-bottom: 1px solid #e2e8f0;
+  }
+
+  .home-search-field input {
+    max-width: 100%;
+  }
+
+  .home-search-button {
+    justify-content: center;
+    padding: 13px 12px !important;
+    white-space: nowrap;
+  }
+
+  .home-hero__title {
+    font-size: clamp(2rem, 8vw, 2.8rem) !important;
+  }
+
+  .home-benefits-section,
+  .home-catalog-section {
+    padding: 36px 16px !important;
+  }
+
+  .hotel-filters {
+    align-items: flex-start !important;
+  }
+
+  .hotel-destination-filters {
+    width: 100%;
+  }
+
+  .hotel-price-filter {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 480px) {
+  .site-header {
+    gap: 10px;
+  }
+
+  .site-header > a:first-child {
+    gap: 8px !important;
+  }
+
+  .site-header__actions {
+    gap: 8px !important;
+  }
+
+  .site-header__actions a {
+    padding: 8px 12px !important;
+    white-space: nowrap;
+  }
+
+  .site-header__nav {
+    justify-content: space-between !important;
+  }
+
+  .home-search-form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .home-search-field:first-child,
+  .home-search-field:nth-child(2) {
+    grid-column: auto;
+  }
+
+  .home-search-button {
+    width: 100%;
+  }
+
+  .home-hero__title {
+    font-size: clamp(1.8rem, 9vw, 2.2rem) !important;
+  }
+
+  .hotel-card-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 18px !important;
+  }
+}
